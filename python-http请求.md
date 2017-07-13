@@ -33,7 +33,7 @@ print r.text
 
 import httplib,urllib,requests
 class httpAct:
-    def __init__(self,request_header={"Accept-Language":"zh-CN,zh"},request_body={'UserID':'xn001241','Password':'Nc@20170210'},url="http://10.18.4.7:8080/nc/Logon.jsp",request_ip="10.18.4.7",port=8080):
+    def __init__(self,request_header={"Accept-Language":"zh-CN,zh"},request_body={'UserID':'xn001241','Password':'Nc@20170210'},url="http://10.1.1.1:8080/nc/Logon.jsp",request_ip="10.1.1.1",port=8080):
         self.request_header=request_header
         self.request_body=request_body
         self.url=url
