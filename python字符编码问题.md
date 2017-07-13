@@ -46,8 +46,6 @@ print len(fp.read())  
 fp.close()   
 
 
-
-
 三、编码问题
 1、使用该连接（conn=MySQLdb.connect(self.host,self.user,self.passwd,self.db,self.port,self.charset,cursorclass = MySQLdb.cursors.DictCursor)）语句时，当sql条件或sql查询结果中包含中文时，中文一直显示问号（?）
 
